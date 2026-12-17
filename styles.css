@@ -713,6 +713,7 @@ html[data-theme="dark"] .steps > li::before { color: #14110e; }
 }
 .result-main strong {
   display: block;
+  color: var(--calc-text);
   font-family: var(--font-serif);
   font-size: clamp(32px, 9vw, 42px);
   line-height: 1.15;
